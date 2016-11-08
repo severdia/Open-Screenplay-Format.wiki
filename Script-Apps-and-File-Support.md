@@ -22,6 +22,6 @@ Export: PDF, RTF, formatted ASCII, HTML, Final Draft XML (.fdx), Fountain (.foun
 https://www.celtx.com  
 Supports: Celtx (.celtx)  
 Format License: Mozilla Public License version 2.0  
-Converts: Text, Final Draft XML (.fdx) , Microsoft Word (.doc, .docx), RTF, .cxscript
+Converts: Text, Final Draft XML (.fdx) , Microsoft Word (.doc, .docx), RTF, .cxscript  
 Export: PDF  
   
