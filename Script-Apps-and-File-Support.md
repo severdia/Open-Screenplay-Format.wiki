@@ -1,7 +1,8 @@
 **Fountain**  
 http://fountain.io/  
-Supports: Fountain (.fountain) (aka Screenplay Markdown or SPMD)  
+Supports: Fountain (.fountain)  
 License:  
+Converts: TXT, Screenplay Markdown (.spmd) (Legacy)   
 Apps supporting the Fountain format: http://fountain.io/apps  
   
 **Highland**  
