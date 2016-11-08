@@ -1,0 +1,1 @@
+`<document type="Open Screenplay Format document" version="20">`
