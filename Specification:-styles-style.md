@@ -1,0 +1,14 @@
+`  <styles>`
+    `<style name="Normal Text" builtin="1" builtin_index="0" label="Normal Text" font="Courier Screenplay" size="12"/>`
+    `<style name="Scene Heading" builtin="1" builtin_index="1" label="Scene Heading" basestylename="Normal Text" style_enter="Action" font="Courier Screenplay" size="12" spacebefore="2.0" keepwithnext="1" allcaps="1"/>`
+    `<style name="Action" builtin="1" builtin_index="2" label="Action" basestylename="Normal Text" style_tab_before="Character" style_tab_after="Character" font="Courier Screenplay" size="12" spacebefore="1.0"/>`
+    `<style name="Character" builtin="1" builtin_index="3" label="Character" basestylename="Normal Text" style_enter="Dialogue" style_tab_before="Action" style_tab_after="Action" font="Courier Screenplay" size="12" spacebefore="1.0" keepwithnext="1" leftindent="635" allcaps="1"/>`
+    `<style name="Parenthetical" builtin="1" builtin_index="4" label="Parenthetical" basestylename="Normal Text" style_enter="Dialogue" style_tab_before="Dialogue" style_tab_after="Dialogue" font="Courier Screenplay" size="12" keepwithnext="1" leftindent="508" rightindent="508"/>`
+    `<style name="Dialogue" builtin="1" builtin_index="5" label="Dialogue" basestylename="Normal Text" style_enter="Action" style_tab_before="Parenthetical" style_tab_after="Parenthetical" font="Courier Screenplay" size="12" leftindent="330" rightindent="254"/>`
+    `<style name="Transition" builtin="1" builtin_index="6" label="Transition" basestylename="Normal Text" style_enter="Scene Heading" font="Courier Screenplay" size="12" spacebefore="1.0" align="right" leftindent="1016" rightindent="127" allcaps="1"/>`
+    `<style name="Shot" builtin="1" builtin_index="7" label="Shot" basestylename="Normal Text" style_enter="Action" font="Courier Screenplay" size="12" spacebefore="1.0" keepwithnext="1" allcaps="1"/>`
+    `<style name="Title" label="Title" basestylename="Action" style_enter="Action" style_tab_after="Action" font="Courier Screenplay" size="12" bold="1" italic="0" underline="1" color="#000000" spacebefore="0.0" column="0" linespacing="1.0" keepwithnext="1" align="center" leftindent="0" rightindent="0"/>`
+    `<style name="Heading" label="Heading" basestylename="Normal Text" style_enter="Action" style_tab_after="Action" font="Courier Screenplay" size="12" bold="0" italic="0" underline="1" color="#7F7F7F" spacebefore="2.0" column="0" linespacing="1.0" keepwithnext="1" align="left" leftindent="0" rightindent="0"/>`
+    `<style name="Left column" label="Left column" basestylename="Action" font="Courier Screenplay" size="12" spacebefore="1.0" column="1" linespacing="1.0" keepwithnext="0" align="left" leftindent="0" rightindent="571"/>`
+    `<style name="Right column" label="Right column" basestylename="Action" font="Courier Screenplay" size="12" spacebefore="1.0" column="2" linespacing="2.0" keepwithnext="0" align="left" leftindent="1016" rightindent="0"/>`
+  `</styles>`
